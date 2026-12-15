@@ -1,0 +1,104 @@
+{
+  "stage": "frozen_cap_classifier_evaluation",
+  "completed_at_utc": "2026-12-01T07:26:53.273019+00:00",
+  "test_evaluated": true,
+  "training_run": false,
+  "retraining_run": false,
+  "reserve_2017_used": false,
+  "bill_classification_complete": false,
+  "inputs": {
+    "config\\cap_evaluation.json": "a197b0fce1404be0b92199d7f799eaf51d39efdf538b491f2e4f119089873db1",
+    "results/manifests/cap_training.json": "ca56b3b4b48de897cc914ec0ea69cdb4f622e534b9e169dbb0dbf1949ff41643",
+    "data/processed/cap/test.parquet": "9eae56f8f49f79385a938df8cf6f4fb4c13c83a01ce548d32ac862467a6f9720"
+  },
+  "frozen_development_model_hashes": {
+    "results\\cap_training\\tfidf_converged_v1\\tfidf\\model.joblib": "f85508d4deb43eb8774523ef33e8b8026af3dd26d7a282320a2d7a3ce76f92e3",
+    "results\\cap_training\\tfidf_converged_v1\\tfidf\\validation_candidates.csv": "2f87d3c56bac3574964b31c2cccee600ac12c55b5de3c00a80c93ea3aab01b65",
+    "results\\cap_training\\tfidf_converged_v1\\tfidf\\validation_classification_report.csv": "1624b67bbbe32c6bdae9fe0c202bb4f1da1c2a74b8793a43a889658eb6b9632e",
+    "results\\cap_training\\tfidf_converged_v1\\tfidf\\validation_confusion_matrix.csv": "cca53be47d56983f7e25a4372d4020a60174ffcdd387c1d8cf47976d25b63701",
+    "results\\cap_training\\tfidf_converged_v1\\tfidf\\validation_metrics.json": "4d24b98646c76d4f01f06b3fda27138a98fb4a4f3df6ad1cf904a258770b8ed8",
+    "results\\cap_training\\tfidf_converged_v1\\tfidf\\validation_predictions.parquet": "684fe949985698a499dea156571db28693f04182204154965e8efd08a1531722",
+    "results\\cap_training\\development_v1\\xlmr\\progress.json": "0a9e3a3dc815ecf13cf3aede157dde16521bfe9c3e7d70af2e0be6b5e43891a7",
+    "results\\cap_training\\development_v1\\xlmr\\runtime.json": "3630f10c52747d8907947b2b89aa2bca7eabc45c948f2c2ee40c2b9f4296748e",
+    "results\\cap_training\\development_v1\\xlmr\\selected_checkpoint.json": "b435200c2fe05ff67ff5deecc4cc8e446ae097aae5cdf16691b2d4b4f00485f7",
+    "results\\cap_training\\development_v1\\xlmr\\token_lengths.json": "2d0536c4a18dfdabf88c8c949f0c88f92a035b912d1a0edbf3bcaf96d41ba3da",
+    "results\\cap_training\\development_v1\\xlmr\\training_history.csv": "b346e3661f9e006e2843eed5e220cd455354fbdeb6aaee46fa52a657a1e22a47",
+    "results\\cap_training\\development_v1\\xlmr\\validation_classification_report.csv": "700bb6878bb1528da07c576cd039da1130b8f11378ee610ad238ad59f614f9e4",
+    "results\\cap_training\\development_v1\\xlmr\\validation_confusion_matrix.csv": "d34fc78bd33cfba1a83f3fc5c842cb58e379115926e24a12148a01cdd433c2f8",
+    "results\\cap_training\\development_v1\\xlmr\\validation_metrics.json": "d90f291449f5d6d6c292d48ae0be44004284b9640fe35a021909b86bb4db33d1",
+    "results\\cap_training\\development_v1\\xlmr\\validation_predictions.parquet": "6386532063036c06ced160909e1ef0e2061642a163eca62a12a68226a2895dc2",
+    "results\\cap_training\\development_v1\\xlmr\\model\\config.json": "f006d5833fa5f3a41b262354630806c97d2be00a6c63e9f3ddae8004fe6adb0d",
+    "results\\cap_training\\development_v1\\xlmr\\model\\model.safetensors": "a74fcd8c1afce1b455e11baa096ead246273d41c505da8608c9d2145d4367be1",
+    "results\\cap_training\\development_v1\\xlmr\\model\\special_tokens_map.json": "8574792bfefae68f2ce2eae93a4145d95b1232c59e71094bcdcb49dbcb549c97",
+    "results\\cap_training\\development_v1\\xlmr\\model\\tokenizer.json": "d0091a328b3441d754e481db5a390d7f3b8dabc6016869fd13ba350d23ddc4cd",
+    "results\\cap_training\\development_v1\\xlmr\\model\\tokenizer_config.json": "185f40a89596c504fd7dc7d91515b95844aab2994e778560df9215e0d1164264"
+  },
+  "source_code": {
+    "src/political_topics/cap_evaluation.py": "f5b1124e13023c2c313f54617260b360628d6e7e7d5c12673399b42c9569d9fd"
+  },
+  "outputs": {
+    "results\\cap_evaluation\\heldout_v1\\all_original_rows_tfidf_confusion.csv": "8d30c52ad3abda0b61fc026fcadea78fe084f26eed64147107cdb5a0f0c72a26",
+    "results\\cap_evaluation\\heldout_v1\\all_original_rows_tfidf_report.csv": "60589d77c0f6ebf1b12f159f92db777f60a9ab856b2f72bfd26071975036b755",
+    "results\\cap_evaluation\\heldout_v1\\all_original_rows_xlmr_confusion.csv": "a3d87b3852a1210c79dd15793cd2e64ed32aaffe9664db4651c914e58d360e32",
+    "results\\cap_evaluation\\heldout_v1\\all_original_rows_xlmr_report.csv": "708ae2ad98631b2f5389292b844545a44fae67aea3bb0f1626eff0a5769ab536",
+    "results\\cap_evaluation\\heldout_v1\\frozen_protocol.json": "5e1e927784887c53fa6aefbf5f89d6f0dda6a2548eb3cad6213dfd65220d7651",
+    "results\\cap_evaluation\\heldout_v1\\primary_unseen_unique_tfidf_confusion.csv": "c90ea4f7c3e45420890045daf79f198540a8923feaf6a7f207261baf918b7d29",
+    "results\\cap_evaluation\\heldout_v1\\primary_unseen_unique_tfidf_report.csv": "1371f30bc8229491f8288ac984916405bef6d0369cb0aba0d9cbaf2e4dacb049",
+    "results\\cap_evaluation\\heldout_v1\\primary_unseen_unique_xlmr_confusion.csv": "a7998d0e0329063aab1b61bab4b5620a16c2e5503081adee2846ec64832d8915",
+    "results\\cap_evaluation\\heldout_v1\\primary_unseen_unique_xlmr_report.csv": "ecbbfefa6dc0baf145f559df647ddbecc93c3c390a2de7da6d50e17395a2e85b",
+    "results\\cap_evaluation\\heldout_v1\\test_diagnostics.json": "b7e8c0539f655137c87699edfb6625e0aabaf0deec8ada27ccba11280b4d3492",
+    "results\\cap_evaluation\\heldout_v1\\test_metrics.csv": "a7abdaa633af0e3c31476537bc95838689910398ad4a7bf357d1d6e068c9cef7",
+    "results\\cap_evaluation\\heldout_v1\\test_predictions.parquet": "436d1fa87184320af5d129a18c69a199019dc25e4f0708c5031a53d810173370",
+    "results\\cap_evaluation\\heldout_v1\\test_row_audit.csv": "3b1e0539adce5248e254d4fa1538f4e5d773ce3a6f8294b3c1e5518aa45036a2",
+    "results\\cap_evaluation\\heldout_v1\\validation_comparison.parquet": "6f16e2f2dc1db4c13652cfbfe831b5cbbda3f9d32d1d702d9cb46747b0215297",
+    "results\\cap_evaluation\\heldout_v1\\validation_confusion_pairs.csv": "08cf08f828785a74423360b0356d176576ea4b47f36c3b8c89237383aaeb1e43",
+    "results\\cap_evaluation\\heldout_v1\\validation_errors_all.csv": "70a04a4f91a1de58760243b784f023c1743bacc17385fe9180d4803b1b972498",
+    "results\\cap_evaluation\\heldout_v1\\validation_examples_reviewed.csv": "b8e6a3723c023f84f22b07a74345d856d9519f89c3069dee99c6ce28e68f09a5",
+    "results\\cap_evaluation\\heldout_v1\\validation_manual_review_sheet.csv": "20aacaf26b46fa1e46604833f4ae6d0a5b4493974a60324b47bd7bf31dccb6b3",
+    "results\\cap_evaluation\\heldout_v1\\validation_review_summary.json": "28ee2d84b19947c84005d8281ed9e74272d727a95a4218e82c27df29e2cec4f3"
+  },
+  "metrics": [
+    {
+      "population": "primary_unseen_unique",
+      "model": "tfidf",
+      "rows": 593,
+      "accuracy": 0.654300168634064,
+      "macro_f1": 0.5916839392822174,
+      "weighted_f1": 0.6602283212273733,
+      "macro_recall": 0.6302294326486315
+    },
+    {
+      "population": "primary_unseen_unique",
+      "model": "xlmr",
+      "rows": 593,
+      "accuracy": 0.7386172006745363,
+      "macro_f1": 0.6996399911519076,
+      "weighted_f1": 0.7392847053462658,
+      "macro_recall": 0.7354484411562633
+    },
+    {
+      "population": "all_original_rows",
+      "model": "tfidf",
+      "rows": 622,
+      "accuracy": 0.6591639871382636,
+      "macro_f1": 0.5996405154932853,
+      "weighted_f1": 0.6652772733943545,
+      "macro_recall": 0.6367228137797495
+    },
+    {
+      "population": "all_original_rows",
+      "model": "xlmr",
+      "rows": 622,
+      "accuracy": 0.747588424437299,
+      "macro_f1": 0.711988966432569,
+      "weighted_f1": 0.748268695923585,
+      "macro_recall": 0.747220347884328
+    }
+  ],
+  "notes": [
+    "One saved test inference pass for each frozen model; reuse predictions for reporting.",
+    "Primary eligibility uses text and source order only; test-label conflicts are flagged, not removed.",
+    "Validation review notes are provisional and intentionally sampled, not verified CAP relabellings.",
+    "No current ODA bills, candidate questions, embedding maps or networks processed."
+  ]
+}

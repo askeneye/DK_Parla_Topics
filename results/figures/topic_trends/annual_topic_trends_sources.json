@@ -1,0 +1,14 @@
+{
+  "current_source": "C:\\Users\\asket\\Desktop\\Data Science\\Bachelor Thesis\\Voting_Disconnect\\Topics_Parla\\data\\bills.csv",
+  "current_csv_sha256": "273f09054d5403124eef1b313cd8f0fb4e0bc873b6e68084cb2ce931e3b1dfd8",
+  "historical_years": [
+    1953,
+    2010
+  ],
+  "current_years": [
+    2011,
+    2025
+  ],
+  "current_bills": 2903,
+  "date_source": "bill_trend_dates.csv (official law dates; last recorded vote fallback)"
+}

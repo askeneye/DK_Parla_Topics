@@ -1,0 +1,99 @@
+{
+  "stage": "cap_preparation",
+  "built_at_utc": "2026-11-30T14:22:16.641681+00:00",
+  "inputs": {
+    "data\\raw\\cap\\Love_01092019_-_Sheet1.csv": "931bab2694a5930426603128406852a58b4be777401e46101e28e602de6ee45a",
+    "data\\raw\\cap\\topic_codebook.md": "d8f5e05f8070c5ed21d3129cedef91f3784d9fc88340eca44e89d884ed93f6a9",
+    "data\\raw\\cap\\Codebook_bills_update_1.pdf": "0ef395b4e0d1d7bf806f4a1c6f302e8fc85bc5e1eee0abe1f214ca4583de1004",
+    "config\\cap_preparation.json": "966af6017746d102007c951d8a7ece8683584aef1e28fbcbe41fe6b27a5a0866"
+  },
+  "settings": {
+    "source_year_min": 1953,
+    "source_year_max": 2017,
+    "train_start": 1953,
+    "train_end": 2009,
+    "validation_start": 2010,
+    "validation_end": 2013,
+    "test_start": 2014,
+    "test_end": 2016,
+    "reserved_start": 2017,
+    "text_normalization": "NFKC and whitespace only; original description retained",
+    "duplicate_audit_key": "casefolded normalized text; no punctuation removal",
+    "duplicate_policy": "retain and flag; do not silently deduplicate or relabel"
+  },
+  "source_rows": 15101,
+  "prepared_rows": 15101,
+  "major_topics": 21,
+  "unique_source_ids": 15056,
+  "reused_source_id_rows": 90,
+  "reused_source_ids": 45,
+  "repeated_text_rows": 4044,
+  "repeated_text_groups": 1285,
+  "conflicting_text_groups": 134,
+  "cross_split_text_groups": 9,
+  "splits": [
+    {
+      "split": "reserved",
+      "records": 146,
+      "topics": 17,
+      "first_year": 2017,
+      "last_year": 2017,
+      "seen_earlier": 4
+    },
+    {
+      "split": "test",
+      "records": 622,
+      "topics": 21,
+      "first_year": 2014,
+      "last_year": 2016,
+      "seen_earlier": 9
+    },
+    {
+      "split": "train",
+      "records": 13458,
+      "topics": 21,
+      "first_year": 1953,
+      "last_year": 2009,
+      "seen_earlier": 0
+    },
+    {
+      "split": "undated",
+      "records": 4,
+      "topics": 4,
+      "first_year": null,
+      "last_year": null,
+      "seen_earlier": 0
+    },
+    {
+      "split": "validation",
+      "records": 871,
+      "topics": 21,
+      "first_year": 2010,
+      "last_year": 2013,
+      "seen_earlier": 14
+    }
+  ],
+  "final_train_rows": 14329,
+  "training_run": false,
+  "prediction_run": false,
+  "bill_classification_complete": false,
+  "outputs": {
+    "data\\processed\\cap\\cap_bills.parquet": "82762b313b458d695808bfcb0fc4bd811b92150db2c3f25995f2559b02026317",
+    "data\\processed\\cap\\final_train_through_2013.parquet": "5c99b48908fecc8c77c81f6fa11b12ff26867fd3fd0ae7b854aa0c5eaeaad11f",
+    "data\\processed\\cap\\label_mapping.json": "509c1eb3e79b7f8b69ca7691a80d441f9ae5e7f3702136649c9afb95b8beff72",
+    "data\\processed\\cap\\reserved.parquet": "9a50c2682ab2070e5441110e04062920eb422e37c802f51ba328a23ce97b9514",
+    "data\\processed\\cap\\test.parquet": "9eae56f8f49f79385a938df8cf6f4fb4c13c83a01ce548d32ac862467a6f9720",
+    "data\\processed\\cap\\train.parquet": "44ac7b466897960469ec3b75465babad378b7f2ac6b333fc5792873bee5b0737",
+    "data\\processed\\cap\\undated.parquet": "d683d29ff3c56bf2417f2ab89d2797bc735108180c845bdfb3f032322e506e38",
+    "data\\processed\\cap\\validation.parquet": "4a26b1d718d73dc2909f57674c2f8c8d58af0d5ee6cadcbb7fb1c1fa9fd61eff"
+  },
+  "notes": [
+    "Historical supplied labels retained; this is not classification of the current ODA bill corpus.",
+    "Original source columns/rows retained. Reused source IDs are not assumed unique or mapped to ODA sagid.",
+    "Missing calendar years are not inferred from parliamentary-session year.",
+    "Repeated/conflicting descriptions are audited, not automatically removed or relabelled.",
+    "Temporal splitting does not imply text-disjoint evaluation; seen-in-earlier flags must be considered before performance claims.",
+    "Codebook chapter numbering is display order, not the major code; codes are derived from explicit subtopic prefixes.",
+    "2017 records are reserved, not silently added to the earlier training/test recipe."
+  ]
+}

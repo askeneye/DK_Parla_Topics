@@ -1,0 +1,7 @@
+-r ../requirements.txt
+scikit-learn>=1.6,<1.7
+joblib>=1.4,<2
+torch==2.5.1
+transformers==4.49.0
+sentencepiece>=0.2,<0.3
+safetensors>=0.4

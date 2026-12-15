@@ -1,0 +1,85 @@
+election,cap_topic,topic,questions,passed_bills,bills_with_votes,roll_calls,mps_with_answer_and_vote
+FV11,1,Macroeconomics,3,66,66,285,173
+FV11,2,Civil Rights,2,28,28,40,167
+FV11,3,Health,2,46,46,62,169
+FV11,4,Agriculture,0,20,20,25,0
+FV11,5,Labor,1,43,43,131,172
+FV11,6,Education,1,64,64,69,170
+FV11,7,Environment,0,44,44,75,0
+FV11,8,Energy,0,37,37,39,0
+FV11,9,Immigration,1,42,42,58,164
+FV11,10,Transportation,1,69,69,100,168
+FV11,12,Law and Crime,1,60,60,86,164
+FV11,13,Social Welfare,2,43,43,57,169
+FV11,14,Housing,1,42,42,52,167
+FV11,15,Domestic Commerce,0,71,71,97,0
+FV11,16,Defense,1,5,5,6,147
+FV11,17,Technology,0,19,19,28,0
+FV11,18,Foreign Trade,0,1,1,1,0
+FV11,19,International Affairs,2,11,11,14,163
+FV11,20,Government Operations,2,49,49,71,169
+FV11,21,Public Lands,0,21,21,26,0
+FV11,23,Culture,0,9,9,10,0
+FV15,1,Macroeconomics,1,70,70,274,190
+FV15,2,Civil Rights,2,23,23,39,184
+FV15,3,Health,2,58,58,98,192
+FV15,4,Agriculture,0,23,23,25,0
+FV15,5,Labor,1,47,47,132,187
+FV15,6,Education,1,61,61,84,189
+FV15,7,Environment,1,33,33,55,190
+FV15,8,Energy,0,41,41,49,0
+FV15,9,Immigration,1,84,84,139,192
+FV15,10,Transportation,2,69,69,96,191
+FV15,12,Law and Crime,1,100,100,118,193
+FV15,13,Social Welfare,2,40,40,67,189
+FV15,14,Housing,1,48,48,67,190
+FV15,15,Domestic Commerce,1,69,69,100,191
+FV15,16,Defense,0,10,10,10,0
+FV15,17,Technology,0,17,17,20,0
+FV15,18,Foreign Trade,0,2,2,4,0
+FV15,19,International Affairs,2,6,6,25,177
+FV15,20,Government Operations,1,47,47,88,189
+FV15,21,Public Lands,0,27,27,29,0
+FV15,23,Culture,1,3,3,5,152
+FV19,1,Macroeconomics,3,77,77,280,200
+FV19,2,Civil Rights,4,23,23,28,191
+FV19,3,Health,5,35,35,61,194
+FV19,4,Agriculture,1,11,11,13,177
+FV19,5,Labor,2,51,51,91,196
+FV19,6,Education,4,46,46,61,196
+FV19,7,Environment,3,45,45,56,195
+FV19,8,Energy,0,33,33,46,0
+FV19,9,Immigration,5,41,41,80,194
+FV19,10,Transportation,2,36,36,48,194
+FV19,12,Law and Crime,3,47,47,78,196
+FV19,13,Social Welfare,1,39,39,65,196
+FV19,14,Housing,2,31,31,39,192
+FV19,15,Domestic Commerce,0,45,45,59,0
+FV19,16,Defense,1,6,6,25,168
+FV19,17,Technology,0,15,15,32,0
+FV19,18,Foreign Trade,0,5,5,5,0
+FV19,19,International Affairs,3,8,8,10,182
+FV19,20,Government Operations,4,20,20,24,192
+FV19,21,Public Lands,0,8,8,8,0
+FV19,23,Culture,2,7,7,9,185
+FV22,1,Macroeconomics,2,50,45,222,196
+FV22,2,Civil Rights,3,22,22,36,190
+FV22,3,Health,6,45,41,50,193
+FV22,4,Agriculture,0,7,7,10,0
+FV22,5,Labor,2,35,32,46,190
+FV22,6,Education,5,44,44,54,195
+FV22,7,Environment,2,33,29,35,192
+FV22,8,Energy,3,50,48,67,194
+FV22,9,Immigration,4,35,35,143,196
+FV22,10,Transportation,6,39,38,43,188
+FV22,12,Law and Crime,3,39,37,62,190
+FV22,13,Social Welfare,5,50,48,62,197
+FV22,14,Housing,2,22,22,23,191
+FV22,15,Domestic Commerce,1,39,36,43,196
+FV22,16,Defense,2,9,9,18,181
+FV22,17,Technology,0,14,13,19,0
+FV22,18,Foreign Trade,0,2,1,1,0
+FV22,19,International Affairs,3,7,7,7,169
+FV22,20,Government Operations,1,33,33,44,193
+FV22,21,Public Lands,1,38,35,36,191
+FV22,23,Culture,0,9,8,11,0

@@ -1,0 +1,14 @@
+{
+  "source_year_min": 1953,
+  "source_year_max": 2017,
+  "train_start": 1953,
+  "train_end": 2009,
+  "validation_start": 2010,
+  "validation_end": 2013,
+  "test_start": 2014,
+  "test_end": 2016,
+  "reserved_start": 2017,
+  "text_normalization": "NFKC and whitespace only; original description retained",
+  "duplicate_audit_key": "casefolded normalized text; no punctuation removal",
+  "duplicate_policy": "retain and flag; do not silently deduplicate or relabel"
+}

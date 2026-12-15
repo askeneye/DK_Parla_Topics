@@ -1,0 +1,16 @@
+{
+  "policy_fixed_before_test_scoring": true,
+  "test_years": [2014, 2016],
+  "primary_population": "Unique normalized test descriptions not present anywhere in the original training or validation splits",
+  "overlap_key": "text_audit_key",
+  "deduplication": "Keep first source-order test row per normalized text, without inspecting its label or model predictions",
+  "test_label_conflicts": "Flag and report; never exclude or change test labels because of disagreement",
+  "sensitivity_population": "Every original test row, including exact repeats and development overlap",
+  "metrics": ["accuracy", "macro_f1", "weighted_f1", "macro_recall"],
+  "macro_f1_labels": "All 21 development CAP topics fixed before testing; zero_division=0",
+  "model_selection": "Frozen TF-IDF C=1 and XLM-R epoch 2, both selected on validation only",
+  "retraining": false,
+  "threshold_tuning": false,
+  "reserve_2017_used": false,
+  "oda_predictions": false
+}

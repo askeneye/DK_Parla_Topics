@@ -1,0 +1,87 @@
+{
+  "included": 2919,
+  "reviewed_included": 300,
+  "model_labelled_included": 1579,
+  "selection": "All passed bills; no model-warning or auxiliary-disagreement exclusions",
+  "label_source": "Topics_Parla/data/bills.csv",
+  "label_source_sha256": "273f09054d5403124eef1b313cd8f0fb4e0bc873b6e68084cb2ce931e3b1dfd8",
+  "embeddings_source": "Parla-Topics\\results\\final_20261210\\topic_maps\\embeddings.npz",
+  "training_run": false,
+  "settings": {
+    "e5_PCA": {
+      "method": "PCA",
+      "seed": 42,
+      "pacmap": "0.9.1",
+      "sklearn": "1.6.1",
+      "n_neighbors": 10,
+      "MN_ratio": 0.5,
+      "FP_ratio": 2.0,
+      "num_iters": [
+        100,
+        100,
+        250
+      ],
+      "apply_pca": false,
+      "knn_backend": "faiss",
+      "initialization": "pca",
+      "pca_components": 50
+    },
+    "e5_PaCMAP": {
+      "method": "PaCMAP",
+      "seed": 42,
+      "pacmap": "0.9.1",
+      "sklearn": "1.6.1",
+      "n_neighbors": 10,
+      "MN_ratio": 0.5,
+      "FP_ratio": 2.0,
+      "num_iters": [
+        100,
+        100,
+        250
+      ],
+      "apply_pca": false,
+      "knn_backend": "faiss",
+      "initialization": "pca",
+      "pca_components": 50
+    },
+    "classifier_PCA": {
+      "method": "PCA",
+      "seed": 42,
+      "pacmap": "0.9.1",
+      "sklearn": "1.6.1",
+      "n_neighbors": 10,
+      "MN_ratio": 0.5,
+      "FP_ratio": 2.0,
+      "num_iters": [
+        100,
+        100,
+        250
+      ],
+      "apply_pca": false,
+      "knn_backend": "faiss",
+      "initialization": "pca",
+      "pca_components": 50
+    },
+    "classifier_PaCMAP": {
+      "method": "PaCMAP",
+      "seed": 42,
+      "pacmap": "0.9.1",
+      "sklearn": "1.6.1",
+      "n_neighbors": 10,
+      "MN_ratio": 0.5,
+      "FP_ratio": 2.0,
+      "num_iters": [
+        100,
+        100,
+        250
+      ],
+      "apply_pca": false,
+      "knn_backend": "faiss",
+      "initialization": "pca",
+      "pca_components": 50
+    }
+  },
+  "limitations": "Exploratory projections; supervised classifier geometry; colours do not independently validate labels.",
+  "historical_cap_labelled_included": 1040,
+  "label_priority": "human_review > historical_cap matched by full title and year > model_prediction"
+}

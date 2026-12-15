@@ -1,0 +1,25 @@
+# Local source data, cached metadata, prepared inputs and dataset exports.
+/data/raw/
+/data/prepared/
+/data/release/
+/data/annotations/
+/data/figure_inputs/
+/data/extensions/
+/data/local_snapshot_manifest.json
+*.zip
+*.tgz
+*.parquet
+*.xlsx
+*.pdf
+*.joblib
+*.safetensors
+*.pt
+*.pth
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.env
+.DS_Store
+
+# Optional training and inference outputs
+/results/reproduction/

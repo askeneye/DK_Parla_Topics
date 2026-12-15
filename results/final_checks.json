@@ -1,0 +1,29 @@
+{
+  "release": "final_20261210",
+  "passed_bills": 2919,
+  "for_against_records": 712076,
+  "reviewed_bills": 300,
+  "human_decisions_differing_from_model": 178,
+  "human_decisions_agreeing_with_model": 122,
+  "machine_labelled_bills": 2619,
+  "new_bill_predictions": 208,
+  "no_retraining": true,
+  "manual_decisions_preserved": true,
+  "unique_actor_roll_call_pairs": true,
+  "row_preserving_joins": true,
+  "metadata_only_passed_bills": 32,
+  "final_map_population": 1447,
+  "maps_include_all_reviewed": true,
+  "executed_walkthrough_cells": 5,
+  "executed_report_plotting_cells": 18,
+  "generated_report_figures": 17,
+  "historical_test_scores_unchanged": true,
+  "git_data_exclusion_checked": true,
+  "latex_standard_book_syntax_check": "passed; bibliography supplied separately by author",
+  "limitations": [
+    "Only 300 bills human-reviewed; new 208 retain machine labels.",
+    "52 added metadata roll calls have no individual records.",
+    "Maps use a selected subset and are not independent validation.",
+    "Exact annotation codebook/materials and remaining technical references need author confirmation."
+  ]
+}

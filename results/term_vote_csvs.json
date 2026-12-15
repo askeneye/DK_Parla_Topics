@@ -1,0 +1,34 @@
+{
+  "P11_15_DK.csv": {
+    "rows": 183908,
+    "original_rows_preserved": 183908,
+    "additional_rows": 0,
+    "first_vote": "2011-09-30 13:00:00",
+    "last_vote": "2015-05-26 13:00:00",
+    "sha256": "653169aaaebb991110fd9a96c2b3e51e7a476dda2398f5efa8187ab681ff8e0e"
+  },
+  "P15_19_DK.csv": {
+    "rows": 208401,
+    "original_rows_preserved": 208401,
+    "additional_rows": 0,
+    "first_vote": "2015-07-03 11:00:00",
+    "last_vote": "2019-05-07 13:00:00",
+    "sha256": "db30d90098101d0a43c76b19ecb8e5704a2123548620d25390be9700ef5824a9"
+  },
+  "P19_22_DK.csv": {
+    "rows": 164342,
+    "original_rows_preserved": 164342,
+    "additional_rows": 0,
+    "first_vote": "2019-06-21 13:00:00",
+    "last_vote": "2022-10-06 09:00:00",
+    "sha256": "6948bb056337b3f23b6e61e67846c4ad822fa9961c8a54fbfa43deb4f8e8e58c"
+  },
+  "P22_26_DK.csv": {
+    "rows": 155425,
+    "original_rows_preserved": 116900,
+    "additional_rows": 38525,
+    "first_vote": "2022-11-16 13:00:00",
+    "last_vote": "2026-02-26 10:20:00",
+    "sha256": "df5990a10fed6cdcadd71a452d0f1da5e8ba6226f8257357cf72dbd9e02e3f75"
+  }
+}

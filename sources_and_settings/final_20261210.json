@@ -1,0 +1,24 @@
+{
+  "version": "final_20261210",
+  "created_at_utc": "2026-12-10T12:19:47.934332+00:00",
+  "passed_bills": 2919,
+  "votes": 712076,
+  "new_bills_classified": 208,
+  "human_reviewed": 300,
+  "human_changed_from_current_model": 178,
+  "human_unchanged": 122,
+  "remaining_machine_labels": 2619,
+  "last_vote": "2026-02-26 10:20:00",
+  "new_model_flags": 78,
+  "new_oda_conflicts": 83,
+  "new_oda_available": 208,
+  "new_actor_candidate_links": 8,
+  "training_run": false,
+  "frozen_model_hashes_verified": true,
+  "annotations_source_hashes": {
+    "results\\passed_bill_topic_comparison\\v1\\manual_review_queue.csv": "bd3eac205f9c42cf81a176e50c5cf5afa574a9cddbf625a1b836d502d9a615fd",
+    "results\\manual_review\\batch_132_v1\\manual_review_batch_132.csv": "e2ab1f7dd541279162d4f59c3365578052957e6045a2ea497368d75ebd36246d"
+  },
+  "new_bills_human_reviewed": 0,
+  "note": "Human decisions override model labels only for explicitly completed annotations; unchanged historical test scores."
+}

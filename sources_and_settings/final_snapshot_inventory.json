@@ -1,0 +1,24 @@
+{
+  "prepared_snapshot_version": "final_20261210",
+  "copied_from": "Parla-Topics/data/processed/final_20261210",
+  "manual_reviews_complete": 300,
+  "new_passed_bills": 208,
+  "training_run": false,
+  "snapshots": {
+    "data\\prepared\\bills.parquet": "47b97930a92720a2a62e45945434dcef8680da16b1566a77ed363ff941986b92",
+    "data\\prepared\\candidate_answers.parquet": "26198c27b178602962305a9f08876c62fcfd8105189afa6de9d016b8f0c909e8",
+    "data\\prepared\\candidate_questions.parquet": "b2afe439278f29904cf3f6b72864a8a2c9766301f6d52960b89117a9ee3d7ee5",
+    "data\\prepared\\label_mapping.json": "509c1eb3e79b7f8b69ca7691a80d441f9ae5e7f3702136649c9afb95b8beff72",
+    "data\\prepared\\votes.parquet": "3307030cd4da024a4d30f28c5ed53f8dc12b8153d0bd3b3f3f8b67f18d4756a8",
+    "data\\annotations\\additional_reviews.csv": "e2ab1f7dd541279162d4f59c3365578052957e6045a2ea497368d75ebd36246d",
+    "data\\annotations\\completed_reviews.csv": "bd3eac205f9c42cf81a176e50c5cf5afa574a9cddbf625a1b836d502d9a615fd",
+    "data/prepared/historical_cap_links.csv": "591cb201f0bfd88cffeda1012bc596333a57e4e28a490f47b52253d859276ed9"
+  },
+  "previous_snapshot_backup": "output\\examiner_snapshot_before_final_20261210",
+  "note": "Earlier original-run manifests remain historical; this supersedes the earlier local snapshot inventory.",
+  "bill_label_sources": {
+    "human_review": 300,
+    "historical_cap": 1040,
+    "model_prediction": 1579
+  }
+}

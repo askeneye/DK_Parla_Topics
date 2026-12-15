@@ -1,0 +1,23 @@
+{
+  "adopted_case_statuses": ["Stadfæstet", "Vedtaget", "3.beh./Vedtaget"],
+  "scope": "ODA case type 3, current case status adopted/ratified; not any passed amendment/procedural vote",
+  "primary_cap_input": "title",
+  "reuse_frozen_predictions": true,
+  "e5_model": "intfloat/multilingual-e5-base",
+  "e5_revision": "d128750597153bb5987e10b1c3493a34e5a4502a",
+  "e5_max_length": 512,
+  "oda_aggregation": "Maximum CAP subtopic cosine per major; top major per ODA tag; strongest tag per case, as in cap_analysis_ANEY.ipynb cells 16-19",
+  "oda_multitag_sensitivity": "Also retain union of top-major suggestions across all case tags",
+  "parlamint_mapping_source": "Historical project heuristic, cap_analysis_ANEY.ipynb cell 4 and cap_dataset_prep_ANEY.ipynb cell 6; not an official or validated gold CAP crosswalk",
+  "parlamint_domain_to_cap": {
+    "Economy": [1], "Health": [3], "Agriculture": [4, 15], "Labour": [5],
+    "Education": [6], "Environment": [7], "Energy": [8, 7], "Immigration": [9],
+    "Infrastructure": [10, 17], "Justice": [12, 20], "Social": [13, 2],
+    "Housing": [14], "Local": [4, 20], "Business": [15], "Defence": [16],
+    "Foreign": [19], "Europe": [19], "Territories": [21], "Culture": [23, 2, 15], "other": [20]
+  },
+  "review_disagreement_increment": 0.1,
+  "missing_metadata": "Unknown, never disagreement",
+  "parlamint_case_domains": "Union of domains over accepted current session+case links; domain-set variation retained and flagged",
+  "human_gold_labels_used": false
+}

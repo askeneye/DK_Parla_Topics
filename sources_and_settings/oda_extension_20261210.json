@@ -1,0 +1,62 @@
+{
+  "created_at_utc": "2026-12-10T12:12:33.670838+00:00",
+  "requested_window": {
+    "start_inclusive": "2025-03-19T00:00:00",
+    "end_exclusive": "2026-06-04T00:00:00"
+  },
+  "electoral_boundary": "2026-03-24; government endpoint is not the electoral-period endpoint",
+  "additional_roll_calls": 425,
+  "individual_records_all_categories": 66767,
+  "additional_for_against_rows": 38525,
+  "extended_for_against_rows": 712076,
+  "additional_distinct_cases": 346,
+  "new_case_ids": 346,
+  "passed_bills_in_extension": 208,
+  "new_passed_bill_ids": 208,
+  "extended_passed_bill_rows_pending_cap": 2919,
+  "last_downloaded_vote": "2026-02-26 10:20:00",
+  "rollcalls_without_individual_records": 52,
+  "additional_rollcalls_by_period": {
+    "FV22": 425
+  },
+  "additional_votes_by_period": {
+    "FV22": 38525
+  },
+  "additional_vote_category_counts": {
+    "For": 22836,
+    "Fravær": 27336,
+    "Hverken for eller imod": 906,
+    "Imod": 15689
+  },
+  "for_against_rows_linked_to_existing_candidates": 35255,
+  "new_voting_actor_ids": 7,
+  "new_actor_election_roster_rows": 9,
+  "new_accepted_candidate_links": 8,
+  "source_dates": "Window selected using Sagstrin/dato; vote timestamps use the associated ODA meeting date.",
+  "limitations": [
+    "New bill CAP classifications are pending, not inferred from unrelated bills.",
+    "Existing accepted candidate links reused by actor ID; new unique-name links are provisional and audited.",
+    "No dated party-membership inference; static reused labels explicitly marked.",
+    "No existing report figures, annotations or active release overwritten."
+  ],
+  "protected_inputs": {
+    "data\\processed\\parliamentary_votes.parquet": "7572f97426816255b9b9a122952faee6f91eb4a562b4df4b72dd66391a5296fd",
+    "data\\processed\\cap_predictions\\passed_bill_topic_comparison.parquet": "d8ab14217fe25d715f263bf762667537235d98ad38629d5b358ca8728b9b58c2",
+    "data\\processed\\candidate_answers_matched.parquet": "6b3dfa89037cfc5faad7c918369eeb3624b70fda6751f92c6b26051ce7ce9f12"
+  },
+  "outputs": {
+    "additional_case_context.csv": "271ceaddb5b119c5f0cf9a108ae5c70aa0cab6bcd1e37c08801d1e7434e8ae8e",
+    "additional_case_context.parquet": "a8254ebd175b2dc75753dcdaa75b7d130d5380c5580b77129f1d9f9ef37fd69f",
+    "additional_votes.parquet": "e1fd6753faa790321c549ad480c3b35c17441d198241a7146127e54ccb03901f",
+    "additional_votes_candidate_linked.parquet": "b4d9190cb760dc8bfd247032b9bae812b09ec88075d0897334c951b2498bc2a8",
+    "new_actor_candidate_name_audit.csv": "674cdc4a3c60c4ec038d32a4759ef89623456f2da98a60666f46d72f94fc339e",
+    "oda_votes_all_categories.parquet": "7bc226838d0634ad81d2e8602a97498d7d9868619b01535ebc3ad5e83072fe40",
+    "parliamentary_votes_extended.parquet": "3307030cd4da024a4d30f28c5ed53f8dc12b8153d0bd3b3f3f8b67f18d4756a8",
+    "passed_bills_extended_pending_cap.parquet": "052b337220aec278d42098d74a1697cb8f23f7ed46dbc182b14c58b15be98e85",
+    "roll_call_coverage.csv": "515418cfb5befef5da0579a22f286ba3e58ded9e84711d1552066e51639da3ba",
+    "summary_before_additional_name_links.json": "38f1bcc4c90ac10e36260cde3a66a596dc6ecfc6351e2be5bd53736a4dd9f425",
+    "additional_passed_bills.csv": "c2ca48668c4fb8e95b8809aba0ef6b63ab42d62c8e3bf907c0c0bf789dc64b51"
+  },
+  "cache_files": 1087,
+  "script_sha256": "9be52a28a4de4433137055f3d41aec1ee5b62500ee90140d32c71d6db6d11cf6"
+}

@@ -1,0 +1,58 @@
+{
+  "built_at_utc": "2026-11-30T13:14:42.557622+00:00",
+  "inputs": {
+    "data\\raw\\candidate_test\\Kandidattestdata.xlsx": "fa8a7af0e420870c214006fee54032607537aa5489f401de4e4c63ae08b3be3b",
+    "data\\processed\\parliamentary_votes.parquet": "7572f97426816255b9b9a122952faee6f91eb4a562b4df4b72dd66391a5296fd"
+  },
+  "answer_rows": 99911,
+  "candidate_election_records": 3249,
+  "accepted_matches": 787,
+  "mixed_workbook_columns_stored_as_text_with_raw_json_backup": [
+    "gender",
+    "Answer (Text)",
+    "Answer (text)"
+  ],
+  "counts": [
+    {
+      "election": "FV11",
+      "ambiguous_multiple_candidates": 2,
+      "matched_name_unique": 181,
+      "no_name_match": 544
+    },
+    {
+      "election": "FV15",
+      "ambiguous_multiple_candidates": 0,
+      "matched_name_unique": 200,
+      "no_name_match": 563
+    },
+    {
+      "election": "FV19",
+      "ambiguous_multiple_candidates": 0,
+      "matched_name_unique": 205,
+      "no_name_match": 648
+    },
+    {
+      "election": "FV22",
+      "ambiguous_multiple_candidates": 0,
+      "matched_name_unique": 201,
+      "no_name_match": 705
+    }
+  ],
+  "party_label_differences_among_accepted": 349,
+  "notes": [
+    "Match only within the source election's voting roster.",
+    "Exact Unicode name first, otherwise Coscia's Danish-letter replacement key; no fuzzy matching.",
+    "Require one candidate and one actor; ambiguous links are not accepted.",
+    "Birthdate discrepancies are warnings only: workbook dates include placeholders and apparent errors.",
+    "Party differences are diagnostic only; labels are not assumed dated membership.",
+    "All workbook rows and original answer encodings are retained, including unmatched candidates.",
+    "No FV19 answer remapping, voter pruning, vote imputation, CAP classification or networks.",
+    "Unique names are provisional linkage evidence, not proof of identity."
+  ],
+  "outputs": {
+    "candidate_answers_matched.parquet": "6b3dfa89037cfc5faad7c918369eeb3624b70fda6751f92c6b26051ce7ce9f12",
+    "candidate_match_audit.csv": "66de8edf65593f7e7dce29c8cdc31b791372ed6634c25b66bd2c6029b27d4f37",
+    "candidate_name_match_options.csv": "49111065085b3e18be4b960204cb601c884308e2589c17c57542a7b8e2dd0109",
+    "mp_candidate_match_coverage.csv": "03018ecbfb76d29324a459289e7f184ab9e5931abf83e4d833aadc915a14f1bb"
+  }
+}

@@ -1,0 +1,176 @@
+{
+  "stage": "passed_bill_cap_oda_parlamint_comparison",
+  "completed_at_utc": "2026-12-01T07:49:54.322286+00:00",
+  "bill_classification_complete": true,
+  "classification_scope": "passed_only_by_adopted_or_ratified_case_status",
+  "classifier_inference_run": false,
+  "reused_frozen_predictions": true,
+  "training_run": false,
+  "inputs_relative_to_workspace": {
+    "Parla-Topics\\config\\passed_bill_topic_comparison.json": "e6a0be85d03c905426bed85985fa598fc141e9bd7cc3ef52f51acdfe777665c6",
+    "Parla-Topics\\data\\processed\\parliamentary_votes.parquet": "7572f97426816255b9b9a122952faee6f91eb4a562b4df4b72dd66391a5296fd",
+    "Parla-Topics\\data\\processed\\cap_predictions\\parliamentary_bill_cap_predictions.parquet": "8fb498ffed536f7d10b729ed7ca00f1182b9f9f082dd660be284f2d449f16f3d",
+    "Parla-Topics\\data\\processed\\oda_topics\\case_tags_long.parquet": "6bf0b1b81aa13dc9f6f915a76261e665ab8368f52131bb11896a95299bff5712",
+    "Parla-Topics\\data\\processed\\oda_topics\\tag_types.csv": "e016c0975475cd546ae7195b80a9d8fd41e2311ff62123d10b1ec6e43a9a7ae9",
+    "Parla-Topics\\data\\raw\\cap\\topic_codebook.md": "d8f5e05f8070c5ed21d3129cedef91f3784d9fc88340eca44e89d884ed93f6a9",
+    "Parla-Topics\\data\\processed\\parlamint\\domain_taxonomy.csv": "14b6976df74469eeac21f625cb3fcf305a2798c406c214d9e95ca6c8a2ba876f",
+    "Parla-Topics\\results\\manifests\\cap_bill_predictions.json": "0f17ba86afdde531f63cdfe880462ecd974ad4078f637cfd0ebce4b019e6a2f2",
+    "Danish-politics-project\\Danish-politics-project\\notebooks\\cap_analysis_ANEY.ipynb": "a6bdf6bd8cb6ae6d1c249d2c532a1e0cc05fda75df4595e259fc3755e1ad7cbd",
+    "Danish-politics-project\\Danish-politics-project\\notebooks\\cap_dataset_prep_ANEY.ipynb": "23c8981625e600892841a66fa5b3608eef6feb5d19305331ebf8d654ab6805ae"
+  },
+  "settings": {
+    "adopted_case_statuses": [
+      "Stadfæstet",
+      "Vedtaget",
+      "3.beh./Vedtaget"
+    ],
+    "scope": "ODA case type 3, current case status adopted/ratified; not any passed amendment/procedural vote",
+    "primary_cap_input": "title",
+    "reuse_frozen_predictions": true,
+    "e5_model": "intfloat/multilingual-e5-base",
+    "e5_revision": "d128750597153bb5987e10b1c3493a34e5a4502a",
+    "e5_max_length": 512,
+    "oda_aggregation": "Maximum CAP subtopic cosine per major; top major per ODA tag; strongest tag per case, as in cap_analysis_ANEY.ipynb cells 16-19",
+    "oda_multitag_sensitivity": "Also retain union of top-major suggestions across all case tags",
+    "parlamint_mapping_source": "Historical project heuristic, cap_analysis_ANEY.ipynb cell 4 and cap_dataset_prep_ANEY.ipynb cell 6; not an official or validated gold CAP crosswalk",
+    "parlamint_domain_to_cap": {
+      "Economy": [
+        1
+      ],
+      "Health": [
+        3
+      ],
+      "Agriculture": [
+        4,
+        15
+      ],
+      "Labour": [
+        5
+      ],
+      "Education": [
+        6
+      ],
+      "Environment": [
+        7
+      ],
+      "Energy": [
+        8,
+        7
+      ],
+      "Immigration": [
+        9
+      ],
+      "Infrastructure": [
+        10,
+        17
+      ],
+      "Justice": [
+        12,
+        20
+      ],
+      "Social": [
+        13,
+        2
+      ],
+      "Housing": [
+        14
+      ],
+      "Local": [
+        4,
+        20
+      ],
+      "Business": [
+        15
+      ],
+      "Defence": [
+        16
+      ],
+      "Foreign": [
+        19
+      ],
+      "Europe": [
+        19
+      ],
+      "Territories": [
+        21
+      ],
+      "Culture": [
+        23,
+        2,
+        15
+      ],
+      "other": [
+        20
+      ]
+    },
+    "review_disagreement_increment": 0.1,
+    "missing_metadata": "Unknown, never disagreement",
+    "parlamint_case_domains": "Union of domains over accepted current session+case links; domain-set variation retained and flagged",
+    "human_gold_labels_used": false
+  },
+  "summary": {
+    "all_bill_cases_in_votes": 2774,
+    "passed_bills": 2711,
+    "excluded_nonadopted_cases": 63,
+    "passing_vote_nonadopted_status_cases": 1,
+    "eligible_final_vote_passed_bills": 2492,
+    "coverage": {
+      "both": 1662,
+      "oda_only": 802,
+      "neither": 247
+    },
+    "compatibility": [
+      {
+        "source": "ODA selected tag",
+        "available": 2464,
+        "compatible": 1391,
+        "incompatible": 1073,
+        "unknown": 247,
+        "compatibility_share_among_available": 0.5645292207792207
+      },
+      {
+        "source": "ODA any tag sensitivity",
+        "available": 2464,
+        "compatible": 1407,
+        "incompatible": 1057,
+        "unknown": 247,
+        "compatibility_share_among_available": 0.5710227272727273
+      },
+      {
+        "source": "ParlaMint allowed set",
+        "available": 1662,
+        "compatible": 1256,
+        "incompatible": 406,
+        "unknown": 1049,
+        "compatibility_share_among_available": 0.7557160048134778
+      }
+    ],
+    "parlamint_domain_sets_vary": 21,
+    "oda_queries_truncated": 0,
+    "cap_passages_truncated": 0,
+    "accuracy_or_f1_available": false,
+    "human_labels_changed": 0
+  },
+  "source_code_sha256": "fc067d01f9755e7847f0f4fabe6c80e5f075e1d7282b8107068543355fcaa707",
+  "outputs": {
+    "data\\processed\\cap_predictions\\passed_bill_topic_comparison.parquet": "d8ab14217fe25d715f263bf762667537235d98ad38629d5b358ca8728b9b58c2",
+    "results\\passed_bill_topic_comparison\\v1\\all_case_oda_tag_signals.csv": "705ec7acdf4d222271057f8e8adc1c788eb4457ae1c23d9d41c5428caea7f7ee",
+    "results\\passed_bill_topic_comparison\\v1\\cap_subtopic_passages.csv": "1596d51f0e59b4a7711458e4ba6bd80717ce16f960bb4d160113f3bd3ee1b8fc",
+    "results\\passed_bill_topic_comparison\\v1\\compatibility_summary.csv": "3889516b865e92ea571472b96e3183e93bbda44cf91c66b4b1b773843463b9fe",
+    "results\\passed_bill_topic_comparison\\v1\\joint_compatibility.csv": "0e1b6e1e1c086ac7bc0fa4853e367c565334feb025099d4159b351f12688bf36",
+    "results\\passed_bill_topic_comparison\\v1\\manual_review_queue.csv": "ac91af687e20065e8812eae9ffc083972fd6c86f925e23bd8c4806f19c97dfa7",
+    "results\\passed_bill_topic_comparison\\v1\\oda_cap_similarity.npz": "11715954f5d16e5a58cff5923c8a923f6c2970809dc313ae2c354c72ea42fd4e",
+    "results\\passed_bill_topic_comparison\\v1\\oda_to_cap_mapping.csv": "98e03d3d84d41f4c03dd9a904952bdfe426acd3246ffa3b04dff9578251fda69",
+    "results\\passed_bill_topic_comparison\\v1\\parlamint_cap_crosswalk.csv": "2f5521fde7d0e47036aca9e7c998f0c0413fd19e22da72ad9f3edb95760c8420",
+    "results\\passed_bill_topic_comparison\\v1\\passed_bill_selection_audit.csv": "adf3770af6874bef4c21e16497332eff87e67092e3a37eb42615b54ac8671b55",
+    "results\\passed_bill_topic_comparison\\v1\\passed_bill_topic_comparison.csv": "0a0c9ce805773673c88eae4f0e01e55825b2adebb6a388e3f59658b67b269c94",
+    "results\\passed_bill_topic_comparison\\v1\\protocol.json": "cb08a93af9faf24a681c11576eec3aa7a342c5ff88a37690246ed395df6f758e",
+    "results\\passed_bill_topic_comparison\\v1\\summary.json": "539a7b8521e4d79b50e8a373a3e3bf2575813fa68ee9660932913c1157af5f14"
+  },
+  "notes": [
+    "Active analysis dataset contains passed bills only; previous all-bill run retained as immutable provenance.",
+    "Historical notebooks use E5 maximum-subtopic ODA mapping and heuristic ParlaMint allowed sets; these are compatibility signals, not gold labels.",
+    "Current session+case ParlaMint links replace the old date-interval linker; varying domain sets remain flagged.",
+    "No model/label changes, candidate classifications, maps or networks."
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "assembled_at_utc": "2026-12-14T13:16:34.934875+00:00",
+  "script_sha256": "aea780d51511e06776b24b4a88fcdae7ea50fe605eddaf051476f640944f4b53",
+  "inputs": {
+    "data\\prepared\\bills.parquet": "47b97930a92720a2a62e45945434dcef8680da16b1566a77ed363ff941986b92",
+    "data\\prepared\\votes.parquet": "3307030cd4da024a4d30f28c5ed53f8dc12b8153d0bd3b3f3f8b67f18d4756a8",
+    "data\\prepared\\candidate_questions.parquet": "b2afe439278f29904cf3f6b72864a8a2c9766301f6d52960b89117a9ee3d7ee5",
+    "data\\prepared\\candidate_answers.parquet": "26198c27b178602962305a9f08876c62fcfd8105189afa6de9d016b8f0c909e8",
+    "data\\prepared\\label_mapping.json": "509c1eb3e79b7f8b69ca7691a80d441f9ae5e7f3702136649c9afb95b8beff72",
+    "data\\prepared\\party_lookup.csv": "e664ff70cc380975ea8cf405b391c46082f89ea485712a0a1e7e86debca2f5bd",
+    "data\\annotations\\completed_reviews.csv": "bd3eac205f9c42cf81a176e50c5cf5afa574a9cddbf625a1b836d502d9a615fd",
+    "data\\annotations\\additional_reviews.csv": "e2ab1f7dd541279162d4f59c3365578052957e6045a2ea497368d75ebd36246d",
+    "data\\prepared\\historical_cap_links.csv": "591cb201f0bfd88cffeda1012bc596333a57e4e28a490f47b52253d859276ed9"
+  },
+  "outputs": {
+    "data\\release\\bills.csv": "52f3ab612434e6f5b3f6ce8544491070984ce503e8128abf08d0353d72e88923",
+    "data\\release\\bills.parquet": "5554c7f6899177240e9ab4db6bf1d38ebc20ad67888f3faacb85af11ea663ee0",
+    "data\\release\\candidate_answers.parquet": "ca1387890622fb7982c8a2425d6ba351a43f09256ad38ce7d373f730e9073eb8",
+    "data\\release\\candidate_questions.csv": "3826a454e47eef6ef65258395746fe632961cb84a299271ed6bb409a21d4df1c",
+    "data\\release\\candidate_questions.parquet": "e564f3d996f521c49d427d6d9303c21ffc94156cd600f9d4392855e82baab310",
+    "data\\release\\P11_15_DK.csv": "653169aaaebb991110fd9a96c2b3e51e7a476dda2398f5efa8187ab681ff8e0e",
+    "data\\release\\P15_19_DK.csv": "db30d90098101d0a43c76b19ecb8e5704a2123548620d25390be9700ef5824a9",
+    "data\\release\\P19_22_DK.csv": "6948bb056337b3f23b6e61e67846c4ad822fa9961c8a54fbfa43deb4f8e8e58c",
+    "data\\release\\P22_26_DK.csv": "df5990a10fed6cdcadd71a452d0f1da5e8ba6226f8257357cf72dbd9e02e3f75",
+    "data\\release\\votes.parquet": "0e27966e28df80604100debd1d519e546d953e944caaa4862b9e1385d84bd0bb"
+  },
+  "scope": "Assembly from prepared snapshots, not full raw-to-model reconstruction."
+}

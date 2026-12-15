@@ -1,0 +1,168 @@
+{
+  "source_document": "011226.docx",
+  "source_document_sha256": "b1146ca9b805ab05bbd30570e7e467c02a23e8d816a446db6751066b9f3be4d2",
+  "scope": "Final 20261210 corpus and completed human labels; historical evaluation and earlier retrieval diagnostics remain fixed. Topic maps redraw refitted final coordinates.",
+  "figures": [
+    {
+      "gallery_order": 1,
+      "report_chapter": "data",
+      "source_document_image_number": 1,
+      "file": "01_vote_coverage.png",
+      "title": "Parliamentary voting coverage",
+      "sha256": "31aa4db88611ddecf797fbd1b533f57b7d9135416ffb47d7db924881d5f65cdd",
+      "reference_docx_image_sha256": "a27d24a8c358915da0b085e1dcaa98fe9274e6db27d7126e1277fbdce69ee59e",
+      "generated_by": "02_report_figures.ipynb"
+    },
+    {
+      "gallery_order": 2,
+      "report_chapter": "data",
+      "source_document_image_number": 7,
+      "file": "02_historical_cap_topics.png",
+      "title": "Historical CAP topic distribution",
+      "sha256": "f80506bbece3866174bfbf6792bb3b054393cf4da846aeca53cc1a2986f4ab12",
+      "reference_docx_image_sha256": "9fb75e79d6f7297592e60b90f5815199e0c9be0cb1271752e9008decbb2ecd8b",
+      "generated_by": "02_report_figures.ipynb"
+    },
+    {
+      "gallery_order": 3,
+      "report_chapter": "processing",
+      "source_document_image_number": 2,
+      "file": "03_candidate_actor_matches.png",
+      "title": "Linking candidate records to voting actors",
+      "sha256": "94013bc8fe5600345de8ae1b589625960c9be64f1cef8575432a211f094b9ed7",
+      "reference_docx_image_sha256": "a083ea6168e78e7d38b526a7a68b99da4045306f165e3dae1170fbf47e0f5f7d",
+      "generated_by": "02_report_figures.ipynb"
+    },
+    {
+      "gallery_order": 4,
+      "report_chapter": "processing",
+      "source_document_image_number": 9,
+      "file": "04_cap_temporal_splits.png",
+      "title": "CAP training, validation, test and reserve",
+      "sha256": "4a3665fa6781c6154265f0b39798e6535ae38c8fd06abf52bd5777302c301b45",
+      "reference_docx_image_sha256": "1110d26452e0e8d2da8cb68169de3442f6e2022b20af58b1aef68e77c5cf7885",
+      "generated_by": "02_report_figures.ipynb"
+    },
+    {
+      "gallery_order": 5,
+      "report_chapter": "processing",
+      "source_document_image_number": 10,
+      "file": "05_oda_subjects.png",
+      "title": "Native ODA subject information",
+      "sha256": "d06e40064e0aafafd28368bc1c833877d8b899218c813a9cd19e34b9a475f220",
+      "reference_docx_image_sha256": "dcf9bdd6aff0a25364d45c09d0cd9e2c9804748a2133641ffc39300784b69a15",
+      "generated_by": "02_report_figures.ipynb"
+    },
+    {
+      "gallery_order": 6,
+      "report_chapter": "processing",
+      "source_document_image_number": 11,
+      "file": "06_parlamint_case_links.png",
+      "title": "ParlaMint coverage and links to parliamentary cases",
+      "sha256": "99d7c8bb6191c5e4507b7a45a1edfb93610e4fae4b9e50b8dcb5cb2cd7527ef2",
+      "reference_docx_image_sha256": "1ffb55d7e28361354a8e5ec65e0e257a7970b1fb0c45f38112b8ef515ae8009e",
+      "generated_by": "02_report_figures.ipynb"
+    },
+    {
+      "gallery_order": 7,
+      "report_chapter": "results",
+      "source_document_image_number": 12,
+      "file": "07_validation_performance.png",
+      "title": "Classifier validation performance",
+      "sha256": "0c7539d2e0bd577c9a724e5a458eef0125a06f65bcd4350ade70c3451663e8b0",
+      "reference_docx_image_sha256": "6eaa227465d3363de396f6555682aaeda2fd2ef618023f95d9f17db8f1ee895d",
+      "generated_by": "02_report_figures.ipynb"
+    },
+    {
+      "gallery_order": 8,
+      "report_chapter": "results",
+      "source_document_image_number": 14,
+      "file": "08_heldout_topic_performance.png",
+      "title": "Held-out performance differs between topics",
+      "sha256": "5a05812d0e8c2d4a06384053649e5213782b5ef79f3f4f6fd4a281b2e6bfecb4",
+      "reference_docx_image_sha256": "4cc3783aea5ea18430bbe028e861c2ebbb2a5ab948f61f2ce9724d2800735787",
+      "generated_by": "02_report_figures.ipynb"
+    },
+    {
+      "gallery_order": 9,
+      "report_chapter": "results",
+      "source_document_image_number": 16,
+      "file": "09_validation_confusions.png",
+      "title": "Recurring validation confusions",
+      "sha256": "c4198264f17fe56e50dca942a2396e3b61439e955bece7b3eb22137ffb117b4a",
+      "reference_docx_image_sha256": "676bc7e2f99a4f0dd3de121742c2a0c6ef62e385b13af44e3a4d2af514b5abe7",
+      "generated_by": "02_report_figures.ipynb"
+    },
+    {
+      "gallery_order": 10,
+      "report_chapter": "results",
+      "source_document_image_number": 18,
+      "file": "10_oda_parlamint_compatibility.png",
+      "title": "CAP predictions compared with ODA and ParlaMint",
+      "sha256": "71a02612f600aabbb780c39fade74538577312e68ae27cfef9192913ac6ca0a4",
+      "reference_docx_image_sha256": "1257e55946bf25c7ae056e7b02c2b0fa501e4e79f920409b9ede9bfebf865322",
+      "generated_by": "02_report_figures.ipynb"
+    },
+    {
+      "gallery_order": 11,
+      "report_chapter": "analysis",
+      "source_document_image_number": 4,
+      "file": "11_candidate_question_coverage.png",
+      "title": "Candidate-question coverage by topic and election",
+      "sha256": "a41594aebf2eb8e8a03a362a900642902b20e46c5000afbe5772a4591fd34600",
+      "reference_docx_image_sha256": "8baddbfc71f8e5de44194806fc1fea81aa80b3dee0ee3723d104cb4fe02fd71e",
+      "generated_by": "02_report_figures.ipynb"
+    },
+    {
+      "gallery_order": 12,
+      "report_chapter": "analysis",
+      "source_document_image_number": 20,
+      "file": "12_e5_pacmap.png",
+      "title": "E5 bill representations coloured by predicted topic",
+      "sha256": "07ba6ceb8bddb81e53795317ed050613417be237f8a57b3fa456d15332693d4e",
+      "reference_docx_image_sha256": "8000a4a0527f91595a625c2f9bc708a4830f07c1c23349c056dbe46943e07578",
+      "generated_by": "02_report_figures.ipynb"
+    },
+    {
+      "gallery_order": 13,
+      "report_chapter": "analysis",
+      "source_document_image_number": 21,
+      "file": "13_classifier_pacmap.png",
+      "title": "Classifier representations coloured by predicted topic",
+      "sha256": "8433ad8401f9e412b239af5b0873ed3e853f246ada7b9168815efbd7587fe22b",
+      "reference_docx_image_sha256": "dfa36ad42fadfdbbc33e47f17dd452e6f61badcceabb50b9ee974e43038c38a8",
+      "generated_by": "02_report_figures.ipynb"
+    },
+    {
+      "gallery_order": 14,
+      "report_chapter": "analysis",
+      "source_document_image_number": 5,
+      "file": "14_tfidf_question_bill_retrieval.png",
+      "title": "Text similarity as a guide to question\u2013bill matching",
+      "sha256": "4b686b6ce200f529cccb513ee306c12255def1c673ccc2c739a175db3fa0228e",
+      "reference_docx_image_sha256": "46da6093350c8e318440d18ea91a94e0a3f02cb826eaa2f25a47f3390c9d588d",
+      "generated_by": "02_report_figures.ipynb"
+    },
+    {
+      "file": "15_manual_annotation_results.png",
+      "title": "Completed manual annotation",
+      "report_chapter": "results",
+      "sha256": "a859443ce026efd50034bc5869305186c9b4e7e5035052b7e4be7e076cfbb00c",
+      "generated_by": "02_report_figures.ipynb"
+    },
+    {
+      "file": "16_e5_pca.png",
+      "title": "E5 PCA",
+      "report_chapter": "analysis",
+      "sha256": "3174f52690c8f48d4f236bd34f3d409d5b015c1ebcbfa2ca694a95c21820740d",
+      "generated_by": "02_report_figures.ipynb"
+    },
+    {
+      "file": "17_classifier_pca.png",
+      "title": "Classifier PCA",
+      "report_chapter": "analysis",
+      "sha256": "745affa526926e80534e6b8ba1cf661bfc4f503d6038de0dd4a3fd0c33e72810",
+      "generated_by": "02_report_figures.ipynb"
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "status": "review_complete_release_20261210",
+  "rows": {
+    "bills": 2919,
+    "votes": 712076,
+    "candidate_questions": 136,
+    "candidate_answers": 99911
+  },
+  "term_csv_rows": {
+    "P11_15_DK.csv": 183908,
+    "P15_19_DK.csv": 208401,
+    "P19_22_DK.csv": 164342,
+    "P22_26_DK.csv": 155425
+  },
+  "all_parliamentary_cases": 4666,
+  "last_vote": "2026-02-26 10:20:00",
+  "human_labelled_bills": 300,
+  "machine_labelled_bills": 1579,
+  "historical_cap_labelled_bills": 1040,
+  "bill_label_sources": {
+    "model_prediction": 1579,
+    "historical_cap": 1040,
+    "human_review": 300
+  },
+  "planned_human_total": 300,
+  "remaining_to_target": 0,
+  "human_labels_differing_from_model": 178,
+  "unique_question_texts": 130,
+  "accepted_candidate_election_links": 795,
+  "votes_with_passed_bill_topic": 518090,
+  "bills_without_for_against_records": 32,
+  "vote_coverage": [
+    {
+      "election": "FV11",
+      "vote_records": 183908,
+      "roll_calls": 1727,
+      "actors": 226
+    },
+    {
+      "election": "FV15",
+      "vote_records": 208401,
+      "roll_calls": 2017,
+      "actors": 230
+    },
+    {
+      "election": "FV19",
+      "vote_records": 164342,
+      "roll_calls": 1688,
+      "actors": 216
+    },
+    {
+      "election": "FV22",
+      "vote_records": 155425,
+      "roll_calls": 1470,
+      "actors": 232
+    }
+  ],
+  "test_metrics": [
+    {
+      "population": "primary_unseen_unique",
+      "model": "tfidf",
+      "rows": 593,
+      "accuracy": 0.654300168634064,
+      "macro_f1": 0.5916839392822174,
+      "weighted_f1": 0.6602283212273733,
+      "macro_recall": 0.6302294326486315
+    },
+    {
+      "population": "primary_unseen_unique",
+      "model": "xlmr",
+      "rows": 593,
+      "accuracy": 0.7386172006745363,
+      "macro_f1": 0.6996399911519076,
+      "weighted_f1": 0.7392847053462658,
+      "macro_recall": 0.7354484411562633
+    }
+  ]
+}

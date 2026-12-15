@@ -1,0 +1,50 @@
+{
+  "stage": "parlamint_preparation",
+  "built_at_utc": "2026-11-30T14:45:16.815182+00:00",
+  "inputs": {
+    "data\\raw\\parlamint\\ParlaMint-DK.tgz": "f4cb2cb31176e37b2614ba630d2ddcdfd9723be79ed2cd6f4b9098dfa1a31a05",
+    "data\\raw\\parlamint\\README-DK.md": "60c736172a47df30b3ddf7804d3324a3ee8302dfe35c482b1cf6b39f1470d54a",
+    "data\\processed\\oda_topics\\case_topics.parquet": "646a7f91a37eb507058cf352530a4ad84121c88276bab0e52c1b0544340c77b0",
+    "data\\raw\\parlamint\\debat_-_Sheet1.csv": "ed19f63596516e91f756cda03f2945763c5d9e58ae5e6507b03f3eb701dff026",
+    "data\\raw\\cap\\topic_codebook.md": "d8f5e05f8070c5ed21d3129cedef91f3784d9fc88340eca44e89d884ed93f6a9",
+    "config\\cap_preparation.json": "966af6017746d102007c951d8a7ece8683584aef1e28fbcbe41fe6b27a5a0866"
+  },
+  "meeting_files": 947,
+  "sections": 14302,
+  "utterances": 398610,
+  "native_domains": 20,
+  "first_date": "2014-10-07",
+  "last_date": "2022-06-07",
+  "link_status_counts": {
+    "no_explicit_case_reference": 6361,
+    "linked_session_and_case_number": 5741,
+    "no_oda_case_match": 2178,
+    "agenda_date_conflict": 22
+  },
+  "oda_cases": 4371,
+  "oda_cases_with_parlamint": 2315,
+  "historical_cap_debates": {
+    "rows": 24762,
+    "major_topics": 21,
+    "source_sha256": "ed19f63596516e91f756cda03f2945763c5d9e58ae5e6507b03f3eb701dff026",
+    "note": "Separate supplementary source; not merged into CAP bill training and not attached as speech labels."
+  },
+  "training_run": false,
+  "bill_classification_complete": false,
+  "outputs": {
+    "data\\processed\\parlamint\\domain_taxonomy.csv": "14b6976df74469eeac21f625cb3fcf305a2798c406c214d9e95ca6c8a2ba876f",
+    "data\\processed\\parlamint\\historical_cap_debates.parquet": "b89e3c555e99b4673324ad3fe4fe2cee931b93cc77116b2f194a0b309e49a640",
+    "data\\processed\\parlamint\\section_link_audit.csv": "9900fb4e3a64e7314016256dcc6687d24cd0990ce9a91e2d06fba8bfbe377a13",
+    "data\\processed\\parlamint\\sections.parquet": "141b14621a9afc0b62c507ba1aa3559b198d55c9b45317940b1bade2e5a33e6b",
+    "data\\processed\\parlamint\\utterances.parquet": "f63b2567209b35444393e615a3848ff83b2e0cde6e3fbf4510496aa5b1e2cec4",
+    "data\\processed\\parliamentary_case_context.parquet": "635d203ccee0ddfb2e12999868e5a7cc7a5799d83298c6e1ba7c062e1dba9856"
+  },
+  "notes": [
+    "Native ParlaMint domains, native ODA tags and historical CAP debate labels remain separate.",
+    "Link by exact parliamentary session + normalized case number, with ambiguity/date checks; not the legacy date-containment heuristic.",
+    "Varying domain sets are retained as metadata, not discarded or treated as one CAP label.",
+    "Native speaker IDs are not ODA actor IDs; no speech-to-MP identity matching is inferred.",
+    "Utterances retain all roles, including chairs; section text aggregates their seg text without opinion inference.",
+    "Original vote/answer/classification/embedding data are not modified; case context is a separate many-to-one lookup."
+  ]
+}
